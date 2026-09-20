@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c50f8eeb7ef24f3456bf447e",
+  "owner": "mk5ajyye",
+  "repo": "page-b71e9f78ec9ef8e33c9ca81b",
+  "title": "MZFast",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "b71e9f78ec9ef8e33c9ca81b",
+      "a": "MZFast",
+      "b": "2027最新官网",
+      "entity": "MZFast",
+      "brand": "MZFast",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "05bf84a15c87b4c2ca454a82205ff416ed34379300faa1f97b179efae5acf019",
+      "content": {
+        "primary_entity": "MZFast",
+        "keyword1": "MZFast",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_DESCRIPTION": "，MZFast 是面向跨境场景的海外加速服务品牌，提供基础版每月 15 元 100GB 流量、旗舰版每月 35 元 300GB 流量与 IPLC 专线游戏优化、团队版每月 85 元 1000GB 流量与 20 台设备支持等套餐。用户可按设备数量与月流量需求选择合适方案，并按客户端文档导入订阅使用。",
+          "AI_HERO_SUBTITLE": "MZFast 海外加速，按需选套餐",
+          "AI_HERO_INTRO": "MZFast 为跨境访问提供网络加速方案，套餐覆盖轻度浏览到多设备团队协作。基础版适合日常使用，旗舰版增加流媒体解锁与游戏专线优化，团队版面向高带宽与多设备场景。",
+          "AI_VISUAL_TITLE": "MZFast 海外加速套餐",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备区分",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 游戏加速优化",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备在线",
+          "AI_FEATURES_TITLE": "MZFast 使用特点",
+          "AI_FEATURES_INTRO": "从套餐选择、设备需求到订阅周期，MZFast 提供清晰的配置方向。",
+          "AI_FEATURE_TITLE_1": "按设备数量选套餐",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台设备同时在线。",
+          "AI_FEATURE_TITLE_2": "按流量需求定档位",
+          "AI_FEATURE_TEXT_2": "每月 100GB、300GB 与 1000GB 流量梯度，适合个人到团队的访问强度。",
+          "AI_FEATURE_TITLE_3": "年付价格更实惠",
+          "AI_FEATURE_TEXT_3": "基础版年付 150 元，旗舰版年付 350 元，团队版年付 850 元，可按周期选择。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "根据设备类型选择客户端并导入订阅，台式机、笔记本与移动端分别有对应工具。",
+          "AI_PLANS_TITLE": "MZFast 套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版平衡流量与专线优化，团队版面向多设备高带宽需求。",
+          "AI_GUIDE_TITLE": "MZFast 配置三步",
+          "AI_GUIDE_INTRO": "选择服务套餐、查看设备适配要求、按客户端文档导入订阅，即可开始使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "按设备数量与月流量需求选择基础版、旗舰版或团队版。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与在线数量是否符合所选套餐的支持范围。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "按对应客户端文档配置订阅信息，完成设备接入。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "MZFast 加速从选套餐开始",
+          "AI_CLOSING_TEXT": "根据设备与流量需求选择套餐，按客户端文档完成订阅配置。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "MZFast 套餐之间主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "主要区别在流量额度、同时在线设备数和线路类型。基础版 100GB、3 台设备；旗舰版 300GB、5 台设备并含 IPLC 专线；团队版 1000GB、20 台设备。",
+          "AI_FAQ_QUESTION_2": "基础版能满足流媒体需求吗？",
+          "AI_FAQ_ANSWER_2": "基础版解锁基础流媒体，适合日常浏览与普通视频。若需要更稳定的原生流媒体解锁与游戏加速，可考虑旗舰版或团队版。",
+          "AI_FAQ_QUESTION_3": "订阅可以同时在多台设备上使用吗？",
+          "AI_FAQ_ANSWER_3": "可以。基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线，超出数量需调整套餐。",
+          "AI_FAQ_QUESTION_4": "按月付费和按年付费如何选择？",
+          "AI_FAQ_ANSWER_4": "年付折算后价格更优惠，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。若想先体验，可先按月付费再决定是否转年付。",
+          "AI_FAQ_QUESTION_5": "团队版适合哪些使用场景？",
+          "AI_FAQ_ANSWER_5": "团队版提供 1000GB 流量与 20 台设备支持，适合多人协作、需要高带宽节点或企业定制路由的场景，并配有专属客户经理。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hzxmq.cn",
+    "host": "hzxmq.cn"
+  },
+  "file_hashes": {
+    "index.html": "4d0c51b0c2099d2f1719239bd5a8e59c7f63caaf9a47b41674f43b2635e30485",
+    "sitemap.xml": "6b53e55bfafbce33d96ceb1fd010a824b4db7509507284665752a13de066a00d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a95f10ea575de5131ede93a27526df338f034460460364f277710b0e334da045",
+    "robots.txt": "b18144c585cc05058f6877e2c8f6e38713df719f306a0806c790aea5cb74870c",
+    "ad69894392299939d537d06ec6cf532d.txt": "d9a334817f05517baa32fce81ed4942663b78c2c5887007d914463fce059d080"
+  },
+  "revision": "d23c933efcfd84904073b465e41c027e44ec9134ca7c9f788a30446a276ef400"
+}
